@@ -1,0 +1,33 @@
+*
+**
+***
+**
+Line Limit Exceeded
+
+Program Terminated Normally
+
+CAT CAN RAT
+
+Program Terminated Normally
+
+Invalid Page Fault
+
+ABCD
+ABCD
+MATCH
+Time Limit Exceeded
+
+Operand Error
+
+Operation Code Error
+
+Out of Data
+
+Operation Code Error
+
+SHE SELLS SEA SHELLS ON
+Operation Code Error
+
+SHE SELLS SEA SHELLS ON
+Time Limit Exceeded
+
